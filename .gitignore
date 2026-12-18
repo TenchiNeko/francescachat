@@ -1,0 +1,17 @@
+__pycache__/
+.venv/
+.env*
+*.log
+*.db*
+*.sqlite*
+*.pkl
+*.safetensors
+*.gguf
+*.pt
+*.bin
+*.jsonl
+!examples/train.jsonl
+!examples/eval.jsonl
+private/
+runs/
+cache/
